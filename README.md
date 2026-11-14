@@ -11,7 +11,7 @@ I enjoy building practical tools, plugins, and web applications that make everyd
     "Web Development",
     "Plugin Development",
     "GIS & Mapping",
-    "Automation"
+    "AI Automation"
   ],
   "stack": {
     "web": ["Laravel", "JavaScript", "React"],
