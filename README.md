@@ -14,7 +14,7 @@ I enjoy building practical tools, plugins, and web applications that make everyd
     "AI Automation"
   ],
   "stack": {
-    "web": ["Laravel", "JavaScript", "React"],
+    "web": ["Laravel", "JavaScript", "TypeScript", "React"],
     "gis": ["QGIS", "PostGIS", "Leaflet"],
     "automation": ["Python", "Make.com", "Zapier"],
     "database": ["PostgreSQL", "MySQL, SQLite"]
