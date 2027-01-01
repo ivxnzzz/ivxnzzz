@@ -8,7 +8,7 @@ I build small, practical tools: QGIS plugins, Windows apps and websites. Based i
 |---|---|
 | **Web** | Laravel, React, TypeScript, JavaScript |
 | **Mobile** | Expo |
-| **Desktop** | Electron |
+| **Desktop** | Electron, Rust |
 | **GIS** | QGIS, PostGIS, Leaflet |
 | **Automation** | Python, Make.com, Zapier |
 | **Databases** | PostgreSQL, MySQL, SQLite |
