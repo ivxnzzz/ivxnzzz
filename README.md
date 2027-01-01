@@ -1,10 +1,15 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/face-dark.svg">
+  <img src="assets/face-light.svg" width="100%" alt="Dithered drawing of a deadpan face that glances sideways and blinks">
+</picture>
+
 # Hi, I'm Iven 👋
 
 I build small, practical tools: QGIS plugins, Windows apps and websites. Based in the Philippines.
 
 ## What I work with
 
-| | |
+| Area | Tools |
 |---|---|
 | **Web** | Laravel, React, TypeScript, JavaScript |
 | **Mobile** | Expo |
@@ -17,4 +22,4 @@ I build small, practical tools: QGIS plugins, Windows apps and websites. Based i
 
 My tools are free to use. If one saves you time, you can buy me a coffee.
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ivxnzzz)
+<a href="https://buymeacoffee.com/ivxnzzz"><img src="assets/coffee.svg" height="44" alt="Buy me a coffee"></a>
